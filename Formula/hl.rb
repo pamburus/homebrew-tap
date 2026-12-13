@@ -10,17 +10,17 @@ class Hl < Formula
   end
 
   bottle do
-    root_url "https://github.com/pamburus/homebrew-tap/releases/download/hl-0.36.5"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "1cc9e5aac3688e41008b4393146a5f6ea70eef41e486008a025883b0ebba12fe"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia: "92efc8e6bcc9ad9f94f0681f4b987c8f4371195687f4f2e154c9329f07a322ce"
-    sha256 cellar: :any_skip_relocation, arm64_sonoma:  "f3a4917a695df03c50c175c0f43c7b8d5a684fb17aefbab24c5901a8ef0b8df5"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:  "cb2236d338bd0e8aba96e2c662d7efe9f31741f9b6ddb97772f879c011613801"
+    root_url "https://github.com/pamburus/homebrew-tap/releases/download/hl-0.36.7"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "e238ddeac39c75269f08c1f7cab0f4a34ed0371ab1c72c0caa9e91fc74e6e550"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "3b7fbb9dc88824474b26ad06012f4e0a17209f8904967f9d3850c36ccfa810f9"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "94f73418ec8c779a5d0263486825bac620f4826669ce894c091bf2f20a7d6c4e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8ce1ae52acc01a4663781e2991636e2c4312a26af4edaa8b863ce7b688df96ce"
   end
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-macos-x86_64.tar.gz"
-      sha256 "716b1092e93016c5bf7fa18a22d4faed62ca2d87c743d7f8e9de4d5d6349a950"
+      url "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-x86_64.tar.gz"
+      sha256 "ef70fe27a584a955c39adae2349fc411c891f3c95513b6060d4304a30b924460"
 
       define_method(:install) do
         bin.install "hl"
@@ -29,8 +29,8 @@ class Hl < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-macos-arm64.tar.gz"
-      sha256 "cd3ecd9d7914175c12e2d8137ea1b299a0d71ba514eb60a2a673917075ed3eb7"
+      url "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-macos-arm64.tar.gz"
+      sha256 "48ad9a0dbc2c75fdd57869f6f0324a24d4aac761d3ef35cca5af9555937d44b3"
 
       define_method(:install) do
         bin.install "hl"
@@ -42,8 +42,8 @@ class Hl < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-linux-x86_64-musl.tar.gz"
-      sha256 "e38e8cd156bf7db377da6ce680166d0e330a0b77ded5f41ef69696ad0e8147bc"
+      url "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-x86_64-musl.tar.gz"
+      sha256 "5112e9d8d2e2cf28fbef812fe284f3774f01446ce5b8e602e2dc9f35a3af8de6"
 
       define_method(:install) do
         bin.install "hl"
@@ -52,8 +52,8 @@ class Hl < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pamburus/hl/releases/download/v0.36.5/hl-linux-arm64-musl.tar.gz"
-      sha256 "00efdc6e1b8de38174089555f1dc3846c93db9fb9252143a10b1a91f39dba7e8"
+      url "https://github.com/pamburus/hl/releases/download/v0.36.7/hl-linux-arm64-musl.tar.gz"
+      sha256 "4f7fbe1cc1d5387f48fe4dea038850522171a04173eae39b8efd324d4ccc94bf"
 
       define_method(:install) do
         bin.install "hl"
