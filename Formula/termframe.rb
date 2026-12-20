@@ -10,17 +10,17 @@ class Termframe < Formula
   end
 
   bottle do
-    root_url "https://github.com/pamburus/homebrew-tap/releases/download/termframe-0.11.2"
-    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "6ce27c0b274f341aa18b946d392f992dbd20faefe534e41495b7af89d5195832"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "a29c4e805ea44edf8e047861b2e34b944b385ceafa4e88c0e1a2e44c2021a47b"
-    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "f4959cc4e6c015670af58e8dea25bd7d64f2ecd6e6a5de4d2ed01abfac62ef29"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:      "8c1b4164bfb1d24ed9afb20d127bcfe1af4a6f7d9c9273b68e4320511d2189e5"
+    root_url "https://github.com/pamburus/homebrew-tap/releases/download/termframe-0.12.0"
+    sha256 cellar: :any_skip_relocation, arm64_golden_gate: "b8b50dab27658ebaaee57c4ae189bcaa1effd49a8cb13ab41220d0bb83424162"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:       "c089b8a3ac88f0d8847241e4692cd1fb552259893118fdbdbabbf2ac60ea6d29"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia:     "981f35e6acf61aa5057791cc4760f41121b3e82838ba46f6a42760317b26e802"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:      "def32e0eca170e9eade9a5588056f7dbc90b6967358287be1547ebac0a6b4c43"
   end
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-x86_64.tar.gz"
-      sha256 "0e0ea9cba876d9a84d4bad72c0c6b7b63f0ea44fad6ea4c707ae5f9c0fb5b5e2"
+      url "https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-macos-x86_64.tar.gz"
+      sha256 "80acd65a8f5f9074bd202ac2f0e4c56a06b7166213955b368c01def628290e18"
 
       define_method(:install) do
         bin.install "termframe"
@@ -29,8 +29,8 @@ class Termframe < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-macos-arm64.tar.gz"
-      sha256 "63f57218387066dfec10b19c33b245770fa67e59535ebd273ef4cdf60a8dcbb0"
+      url "https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-macos-arm64.tar.gz"
+      sha256 "463a0f7bd29dab4896dd0c36844f2ab9f9a2070cb6b9b0383064148d6acf413c"
 
       define_method(:install) do
         bin.install "termframe"
@@ -42,8 +42,8 @@ class Termframe < Formula
 
   on_linux do
     if Hardware::CPU.intel?
-      url "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-x86_64-musl.tar.gz"
-      sha256 "a7a75ca4288d318fd073b807186324b6e6b6c42c0909e3513451c5c18d0f9fc7"
+      url "https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-x86_64-musl.tar.gz"
+      sha256 "4fe38fe46477aec82b0b09ea21aebda48fece7f8b04462dc372930877de30582"
 
       define_method(:install) do
         bin.install "termframe"
@@ -52,8 +52,8 @@ class Termframe < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pamburus/termframe/releases/download/v0.11.2/termframe-linux-arm64-musl.tar.gz"
-      sha256 "81da44511856e7a8b888574dc9b1793a4e0823cee32a4d72f60b88d48597e04a"
+      url "https://github.com/pamburus/termframe/releases/download/v0.12.0/termframe-linux-arm64-musl.tar.gz"
+      sha256 "1b7fddacf39a496d5d76721dc77d4b10f46cca9dd1bd614ecd9af2eb426dda58"
 
       define_method(:install) do
         bin.install "termframe"
